@@ -1,3 +1,3 @@
-PORT=5000
+PORT
 MONGO_URI
-JWT_SECRET="CRM Projectcustomerdb"
+JWT_SECRET
